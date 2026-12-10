@@ -1,4 +1,4 @@
-# Akhil Bade
+# Akhil Reddy Bade
 
 **Cybersecurity | SOC · Detection Engineering · Cloud Security · GRC**
 
