@@ -1,4 +1,4 @@
-# Akhil Reddy Bade
+# Akhil Reddy
 
 **Cybersecurity | SOC · Detection Engineering · Cloud Security · GRC**
 
@@ -14,6 +14,14 @@ I'm transitioning into cybersecurity, building hands-on security labs with real 
 | [EnterpriseGuard](https://github.com/Akhil-DSec/enterpriseguard) | Business security & third-party risk — asset inventory, vendor risk scoring, BIA with RTO/RPO, risk register, remediation tracking | 49 pytest |
 
 Full portfolio overview: [Akhil-DSec/Akhil](https://github.com/Akhil-DSec/Akhil)
+
+## More projects
+
+| Project | What it does | Tests |
+|---|---|---|
+| [Wireshark Packet Analysis Lab](https://github.com/Akhil-DSec/wireshark-packet-analysis-lab) | Real scapy-generated PCAPs — port scan, SYN flood, DNS tunnelling, exfiltration — parsed by a Python analyzer with a Streamlit dashboard and documented Wireshark/tshark filters | 38 pytest |
+| [Sigma & YARA Detection Rules](https://github.com/Akhil-DSec/sigma-yara-detection-rules) | 7 Sigma detection rules converted to Splunk SPL with pySigma, plus 4 YARA rules tested against synthetic benign and malicious samples | 24 pytest |
+| [PowerShell & Bash Security Toolkit](https://github.com/Akhil-DSec/powershell-bash-security-toolkit) | Windows event-log triage and Linux audit scripts — Bash verified on a Linux VM, Windows-only cmdlets honestly marked as needing a Windows host | 27 pytest |
 
 ## What I work with
 
